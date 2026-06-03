@@ -1,0 +1,249 @@
+img
+{
+    width:10em;
+    height: 10em;
+    position: relative;
+    border-radius: 50%;
+    background-position: center center;
+    background-size: 135%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin: 1em auto;
+}
+
+
+main p
+{
+    font-family: 'Oswald', sans-serif;
+    font-size: 1em;
+}
+
+li
+{
+    color: white;
+}
+
+main
+{
+    width: 80%;
+    margin: auto;
+    padding: 0 20px;
+    background-color: #2B262B;
+}
+
+#namn{
+    text-align: center;
+}
+
+
+
+.content .skillbar
+{
+    display: flex;
+    justify-content: center;
+}
+.skillbar
+{ 
+    box-shadow: 5px 5px 40px #111111;
+    border: 0.15em solid black;
+    border-radius: 5%;
+    margin: 1em 30%;
+}
+
+.skillbar ul li
+{
+    
+    list-style: none;
+}
+
+.skillbar .bar
+{
+    
+    border: 0.25em solid white;
+    width: 80%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: inherit;
+    
+}
+
+
+.skillbar .ifylldHTML 
+{
+    background-color: rgb(144, 167, 209);
+    width: 70%;
+    height: 1em;
+    animation: animH 2s forwards ease;
+}
+
+.skillbar .ifylldCSS 
+{
+    background-color: rgb(144, 167, 209);
+    width: 80%;
+    height: 1em;
+    animation: animC 2s forwards ease;
+}
+
+.skillbar .ifylldJAVAS 
+{
+    background-color: rgb(144, 167, 209);
+    width: 60%;
+    height: 1em;
+    animation: animJS 2s forwards ease;
+}
+
+.skillbar .ifylldJAVA 
+{
+    background-color: rgb(144, 167, 209);
+    width: 60%;
+    height: 1em;
+    animation: animJ 2s forwards ease;
+}
+
+.skillbar .ifylldSQL 
+{
+    background-color: rgb(144, 167, 209);
+    width: 60%;
+    height: 1em;
+    animation: animSQL 2s forwards ease;
+}
+
+.cards
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.cards h2
+{
+    color: white;
+}
+
+.cards .projekt
+{
+    box-shadow: 5px 5px 40px #111111;
+    border: 0.15em solid black;
+    width: 30%;
+    text-align: center;
+    margin: 1.5em;
+    border-radius: 5%;
+}
+
+
+@keyframes animH 
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 90%;
+    }
+}
+
+@keyframes animC 
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 95%;
+    }
+}
+
+@keyframes animJS 
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 80%;
+    }
+}
+
+@keyframes animJ
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 90%;
+    }
+}
+
+@keyframes animSQL
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 50%;
+    }
+}
+
+
+
+@media only screen and (max-width: 768px) 
+{
+    .skillbar
+    { 
+        border: 0.25em solid white;
+        width: 100%;
+        border-radius: 5%;
+        margin: 0em;
+    }
+    .skillbar .bar
+    {
+    
+    border: 0.25em solid white;
+    width: 80%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: inherit;
+    
+    }
+
+
+    .cards
+    {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        
+    }
+
+    .cards h2
+    {
+        color: white;
+    }
+
+    .cards .projekt
+    {
+        box-shadow: 5px 5px 40px #111111;
+        border: 0.15em solid black;
+        width: 100%;
+        height: 25em;
+        margin: 2em;
+        text-align: center;
+        border-radius: 5%;
+    }
+
+    
+}
+

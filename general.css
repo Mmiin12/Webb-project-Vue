@@ -1,0 +1,213 @@
+body, html {
+    margin: 0;
+    padding: 0;
+
+    background-color: #ECA72C;
+}
+
+nav {
+    margin-bottom: 44px;
+    height: 80px;
+}
+
+#nav-box {
+    width: 100%;
+    height: 80px;
+
+    background-color: #221E22;
+
+    position:relative;
+    z-index: 4;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+h1 {
+    padding: 0;
+    margin: auto;
+
+    color: white;
+
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 3em;
+}
+
+#content {
+    width: 100%;
+    background-color: #31263E;
+}
+
+main {
+    width: 50%;
+    margin: auto;
+    padding: 0 20px;
+
+    background-color: #2B262B;
+    overflow: hidden;
+}
+
+#hamburger-icon {
+    width: 50px;
+    height: 50px;
+    
+    margin: 15px 5px;
+    padding: 0;
+
+    color: white;
+    display: none;
+
+    font-size: 3em;
+    font-weight: 900;
+    text-align: center;
+}
+
+#nav-options {
+    margin: 0;
+    padding: 0;
+
+    width: 100%;
+    background-color: #363036;
+
+    position:relative;
+    z-index: 3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+}
+
+.option {
+    text-decoration: none;
+    list-style-type: none;
+
+    padding: 10px;
+
+    font-weight: 100;
+    font-family: 'Oswald', sans-serif;
+    color: white;
+
+    transition: background-color 0.5s;
+}
+
+.option:hover {
+    background-color: #272327;
+}
+
+.seperator {
+    height: 50px;
+    width: 100%;
+    background-color: #211C21;
+}
+
+footer {
+    width: 100%;
+    background-color: #211C21;
+}
+
+footer h2 {
+    margin: 0;
+    padding-top: 50px;
+
+    font-size: 3em;
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    color: white;
+}
+
+#footer-flex {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#footer-flex div {
+    width: 200px;
+    height: 100px;
+
+    padding: 10px;
+
+    font-size: 1em;
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    color: white;
+}
+
+
+
+main h1 {
+    text-align: center;
+    margin: 0;
+}
+
+main h3 {
+    color: white;
+
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 1.5em;
+    margin: 0;
+}
+
+main h5 {
+    color: white;
+
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 1em;
+    margin: 0;
+}
+
+main h6 {
+    color: white;
+
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 0.8em;
+    margin: 0;
+}
+
+
+main p {
+    color: white;
+
+    font-family: 'Raleway', sans-serif;
+
+    font-size: 0.8em;
+    padding: 10px 0;
+    margin: 0;
+}
+
+@media only screen and (max-width: 768px) {
+    nav {
+        margin-bottom: 0;
+    }
+
+    h1 {
+        margin: 0;
+        padding: 0 0 0 5px;
+    }
+
+    #hamburger-icon {
+        display: block;
+        cursor: pointer;
+    }
+
+    #nav-options {
+        transition: margin-top 0.5s;
+        display: block;
+    }
+
+    .option {
+        display: block;
+        height: 1.5em;
+        width: calc(100% - 20px);
+    }
+
+    main {
+        margin: auto;
+        width: 85%;
+    }
+}

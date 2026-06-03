@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+        <link href="./../css/vanessa.css" rel="stylesheet">
+        <script src="./../js/vanessa.js" type="module" defer></script>
+        <link href="./../css/general.css" rel="stylesheet">
+        <script src="./../js/main.js" defer></script>
+        <title>Document</title>
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+        <div id="content">
+            <main>
+                <div id="profile"></div>
+                <h1>Vanessa</h1>
+                <div>
+                    <h3>Om mig</h3>
+                    <p>
+                        Hej och välkommen till min värld! Mitt namn är Vanessa, och jag är en passionerad individ med en stark vilja att utforska livet och allt det har att erbjuda. Jag föddes och uppväxte i Linde, och sedan dess har jag genomgått en resa full av spännande upplevelser och lärdomar som har format mig till den person jag är idag.
+                    </p>
+                    <h5>Utbildning:</h5>
+                    <p>
+                        Jag har alltid haft en törst efter kunskap och utbildning. Efter att ha avslutat min grundskola och gymnasium i [Stad], bestämde jag mig för att fortsätta min utbildning vid [Universitet/Högskola]. Där studerade jag [Ämne] och utvecklade en stark förståelse för [Ditt ämne eller område av intresse].
+                    </p>
+
+                    <div id="progress-bars">
+                        <div class="progress-container">
+                            <h3>HTML</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>CSS</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>SASSY</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>JAVA</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>C++</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>C#</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>C</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>PYTHON</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>JS</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>REACT</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>JQUERY</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>PHP</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>SQL</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <h3>NODEJS</h3>
+                            <div class="progress-bar">
+                                <h3>value</h3>
+                                <div class="progress-value"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h5>Karriär:</h5>
+                    <p>
+                        Efter att ha avslutat min utbildning, inledde jag min karriär inom [Bransch]. Jag har arbetat på flera spännande projekt och organisationer, där jag har haft möjlighet att tillämpa mina kunskaper och färdigheter för att göra en positiv inverkan. Mitt arbete har lärt mig vikten av samarbete, problemlösning och att ständigt sträva efter att förbättra mig själv och mina omgivningar.
+                    </p>
+                    <h5>Intressen:</h5>
+                    <p>
+                        När jag inte arbetar älskar jag att utforska mina passioner och intressen. Jag är en [Beskriv ditt intresse, t.ex. entusiastisk fotograf] och älskar att fånga världens skönhet genom min kameralins. Jag är också en [Lägg till ett annat intresse, t.ex. äventyrsentusiast, boknörd, musikälskare, etc.], och jag spenderar mycket tid på att fördjupa mig i detta intresse när jag har möjlighet.
+                    </p>
+                    <h5>Motto:</h5>
+                    <p>
+                        Ett motto som jag lever efter är [Lägg till ditt personliga motto, t.ex. "Lev livet till fullo och sträva efter att alltid vara den bästa versionen av dig själv."]
+                        Jag ser fram emot att fortsätta min resa, utforska nya möjligheter och skapa min egen unika väg genom livet. Tack för att du tog dig tid att lära känna mig lite bättre!
+                    </p>
+
+                    <h1 id="project-title">Mina projekt
+                        <div id="title-animation"></div>
+                    </h1>
+                    <div id="projects"></div>
+                </div>
+            </main>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

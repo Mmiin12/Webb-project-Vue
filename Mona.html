@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Heebo&family=Poppins:wght@200&family=Raleway:wght@300&family=Roboto:ital,wght@0,400;0,500;1,500&display=swap" rel="stylesheet">
+        <link href="./../css/general.css" rel="stylesheet">
+        <link href="./../css/mona.css" rel="stylesheet">
+        <script src="./../js/main.js" defer></script>
+        <title>Document</title>
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+
+        <div class="hero flex items-centre justify-between">
+            <div class="left flex-1 justify-center">
+                <img src="./../image/professinal.gpg.jpeg" alt="Profile">
+            </div>
+            <div class="right flex-1">
+                <h6>Roy Melly</h6>
+                <h2>Marknadsansvarig på BLAST</h2>
+                <p>
+                    
+
+                     Mitt namn är Roy Melly och jobbar på BLAST i snart 7 år.När jag inte är fördjupad i marknadsföringsstrategier och kampanjer, kommer du att se mig utforska naturen, fånga ögonblick genom min kameralins och ägna mig åt lite kulinariska experiment.
+                     Jag tror att livets upplevelser ger bränsle till kreativitet, och jag hämtar inspiration från världen omkring mig.
+                     Under åren har jag finslipat mina kunskaper inom ett brett utbud av marknadsföringsdiscipliner, inklusive digital marknadsföring, innehållsmarknadsföring, social media management, SEO och PPC-annonsering.
+
+                </p>
+                <div>
+                </div>
+            </div>
+        </div>
+    
+        <div class=”wrapper”>
+            <div class=”container”>
+                <h2>Mina Kompetenser </h2>
+            </div>
+        </div>
+       
+
+                <!-- Koda här ifrån -->
+             
+            
+             
+                <div class="skillbar">
+                    <ul>
+                        <li class="html">HTML</li>
+                        <div class="bar">
+                            <div class="fylldHTML"></div>
+                        </div>
+                        
+                        <li class="css">CSS</li>
+                        <div class="bar">
+                            <div class="fylldCSS"></div>
+                        </div>
+
+                        <li class="JavaScript">JavaScript</li>
+                        <div class="bar">
+                            <div class="fylldJavaScript"></div>
+                        </div>
+                    
+                        <li class="sql">SQL</li>
+                        <div class="bar">
+                            <div class="fylldSQL"></div>
+                        </div>
+                    </ul>
+                </div>
+
+
+                <h4 id="project-title">Mina projekt
+                    <div id="title-animation"></div>
+                </h4>
+                <div id="projects"></div>
+
+
+
+           
+
+                <div class="cards">
+                    <div class="projekt1">
+                        <h2>EcoHarvest Initiative</h2>
+                        <p>Kund: Persson AB</p>
+                       
+                        <p> EcoHarvest Initiative är ett projekt fokuserat på hållbart jordbruk och livsmedelsproduktion.
+                             Det syftar till att implementera miljövänliga jordbruksmetoder, främja ekologiskt jordbruk och skapa ett nätverk av lokala bönder som är engagerade i ansvarsfull och etisk livsmedelsproduktion.
+                        </p>
+                    </div>
+                    <div class="projekt2">
+                        <h2>TechHaven CDD</h2>
+                        <p>Kund:TechHaven AB</p>
+                        <p> TechHaven Accelerator är ett program utformat för att vårda och stödja tekniska startups. 
+                            Det ger mentorskap, resurser och finansieringsmöjligheter till innovativa tekniska entreprenörer med målet att påskynda utvecklingen och tillväxten av banbrytande tekniska lösningar.
+                        </p>
+                    </div>
+                    <div class="projekt3">
+                        <h2>HealthyCity 2030</h2>
+                        <p>Kund: Gilbert AB</p>
+                        
+                        <p>  HealthyCity 2030 är ett omfattande stadsprojekt för hälsa och välmående. 
+                             Det involverar stadsplanering, samhällsengagemang och folkhälsoinitiativ som syftar till att skapa hälsosammare, mer beboeliga städer till år 2030.
+                        </p>
+                    </div>
+                    <div class="projekt4">
+                        <h2>AI for Good Challenge</h2>
+                        <p>Kund:AI Comapny AB</p>
+                        <p> Detta projekt är en tävling som uppmuntrar utvecklare och datavetare att använda artificiell intelligens för socialt påverkande projekt.
+                            Deltagarna kommer att skapa AI-lösningar som tar itu med pressande globala utmaningar, såsom klimatförändringar, tillgänglighet till sjukvård eller katastrofhantering.
+                        </p>
+                    </div>
+                    <div class="projekt5">
+                        <h2>Future Leaders</h2>
+                        <p>Kund: Milhart AB</p>
+                        <p>Future Leaders är ett internationellt ungdomsledarskapsinitiativ.
+                         Det syftar till att främja tvärkulturell förståelse och ledarskapsförmåga bland unga vuxna genom utbytesprogram, kulturell fördjupning och samhällsserviceprojekt, för att förbereda dem för att bli framtida globala ledare.
+                        </p>
+                    </div>
+                </div>
+                <!-- ... -->
+
+                <!-- Slut-->
+            </main>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

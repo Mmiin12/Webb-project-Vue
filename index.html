@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>dokument</title>
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <script src="./../js/main.js" defer></script>
+        <script src="./../js/slideshow.js" defer></script>
+        <link href="./../css/general.css" rel="stylesheet">
+        <link href="./../css/frontpage.css" rel="stylesheet">
+        <link href="./../css/slideshow.css" rel="stylesheet">
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+        <div id="front-page">
+            <div class="product-box">
+                <img src="./../image/lemon.png" id="front-drink">
+            </div>
+            <div class="product-box">
+                <div id="front-page-desc">
+                    <h3>FEEL THE BLAST</h3>
+                </div>
+            </div>
+        </div>
+        <div class="seperator"></div>
+        <div id="content">
+            <main>
+                
+                <h1>BLAST</h1>
+
+                <p>
+                    BLAST är ett ledande energidrycksföretag som specialiserar sig på att tillhandahålla högkvalitativa energidrycker till kunder över hela världen. Vi är dedikerade till att erbjuda en produkt som ger energi och fokus för människor som behöver en extra kick under sin dag.
+                </p>
+
+                <h3>Vad BLAST Erbjuder:</h3>
+
+                <p>
+                    <b>Variation av Smaker:</b> BLAST erbjuder ett brett sortiment av spännande och goda smaker för sina energidrycker. Oavsett om du föredrar något fruktigt, tropiskt, eller något med en twist av kolsyra, har vi något för alla smaker.
+                </p>
+                <p>
+                    <b>Högeffektiv Energi:</b> Våra energidrycker är utformade för att ge en snabb och hållbar energiboost. De innehåller noga utvalda ingredienser, inklusive koffein och B-vitaminer, som hjälper till att öka din vakenhet och koncentration.
+                </p>
+                <p>
+                    <b>Kvalitet och Säkerhet:</b> BLAST är engagerade i högsta kvalitet och säkerhetsstandarder i branschen. Våra produkter tillverkas enligt stränga riktlinjer och noggranna kvalitetskontroller för att säkerställa att varje burk lever upp till våra höga krav.
+                </p>
+                <p>
+                    </b>Mångsidig Användning:</b> Våra energidrycker är perfekta för att ge dig energi inför träningspass, studier, långa arbetsdagar, eller när du bara behöver en extra skjuts för att övervinna trötthet.
+                </p>
+                <p>
+                    <b>Engagemang för Hållbarhet:</b> BLAST är engagerat i att minska vår påverkan på miljön. Vi strävar efter att använda miljövänliga förpackningar och produktionsmetoder för att göra vår energidrycksproduktion mer hållbar.
+                </p>
+                <p>
+                    Sammanfattningsvis är BLAST ett pålitligt företag inom energidryckskategorin som erbjuder högkvalitativa produkter med en mängd olika smaker för att tillgodose olika kunders preferenser. Vi strävar efter att ge våra kunder den energi de behöver för att nå sina mål och uppnå framgång i sina dagliga aktiviteter.
+                </p>
+
+                <h3>Se våra produkter!</h3>
+                <div id="slideshow-frame">
+                    <div class="slideshow-button" id="slideshow-left">
+                        <
+                    </div>
+                    <div id="slideshow">
+                        <div id="slideshow-container">
+                            <div class="slideshow-item">
+                                <img src="./../image/grape.png" alt="" class="slideshow-img">
+                                <h3>BLAST GRAPE</h3>
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./../image/lemon.png" alt="" class="slideshow-img">
+                                <h3>BLAST GRAPE</h3>
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./../image/orange.png" alt="" class="slideshow-img">
+                                <h3>BLAST GRAPE</h3>
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./../image/strawberry.png" alt="" class="slideshow-img">
+                                <h3>BLAST GRAPE</h3>
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./../image/vegan.png" alt="" class="slideshow-img">
+                                <h3>BLAST GRAPE</h3>
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./../image/noSuger.png" alt="" class="slideshow-img">
+                                <h3>BLAST GRAPE</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slideshow-button" id="slideshow-right">
+                        >
+                    </div>
+                </div>
+            </main>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

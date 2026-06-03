@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>dokument</title>
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+        <link href="./../css/product.css" rel="stylesheet">
+        <script src="./../js/vue.js" defer></script>
+        <script src="./../js/main.js" defer></script>
+        <link href="./../css/general.css" rel="stylesheet">
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+        <div id="content">
+            <main>
+                <div id="prods">
+                    <div class="product" v-for="x in products">
+                        <img v-bind:src="x.image" alt="error">
+                        <h3>{{x.desc}}</h3>
+                        <p>{{x.price}}kr</p>
+                        <button v-bind:id="x.desc" v-on:click="getProduct($event)">+</button>
+                    </div>
+                </div>
+                
+                <div id="displaySC" v-on:click="toggleCart">
+                    <i id="display-up" v-if="toggle" class="fa-solid fa-arrow-up"></i>
+                    <i id="display-down" v-if="!toggle" class="fa-solid fa-arrow-down"></i>
+                </div>
+
+                <div id="shopping-cart" v-if="!toggle">
+                    <h1>KUND VAGN<br>Total: {{total}}kr</h1>
+                    <div class="item" v-for="x in shopcart">
+                        <img v-bind:src="x.image" alt="error">
+                        <h3>
+                            {{x.desc}} ({{x.amount}}) 
+                        </h3>
+                        <button v-bind:id="x.desc" v-on:click="removeProduct($event)">-</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

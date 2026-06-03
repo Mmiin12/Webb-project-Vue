@@ -1,0 +1,34 @@
+{
+    "projekt": [
+        {
+            "titel": "OptiStream-Effektiviserad Produktionshantering",
+            "kund":"Erik Larsson" ,
+            "foretag":"EnergyX Productions",
+            "beskrivning": "Jag ledde utvecklingen av en skräddarsydd produktionshanteringsplattform som ökade effektiviteten med 30% genom automatisering av produktionsflödet och realtidsdataanalys."
+        },
+        {
+            "titel": "SecureNet - Avancerad Cybersecurity Implementering",
+            "kund":"Lisa Andersson",
+            "foretag": "EnergiShield Corporation",
+            "beskrivning": "Jag skapade och implementerade en omfattande cybersecurity-lösning som säkerställde hög nivå av datasäkerhet för företagets kritiska system och skyddade mot potentiella cyberhot."
+        },
+        {
+            "titel": "SmartGrid Optimization - Avancerad Energiövervakning",
+            "kund":"Markus björnsson",
+            "foretag": "EnergiSpar AB",
+            "beskrivning": "Jag utvecklade och integrerade en intelligent övervakningsplattform som optimerade företagets elnät, möjliggjorde realtidsjusteringar baserat på belastningsmönster och minskade energiförbrukningen med 20%."
+        },
+        {
+            "titel": "Mobile Order Management - Snabbare Leveranshantering",
+            "kund":"Kristijan Duspara",
+            "foretag": "EnergiRush Retail",
+            "beskrivning": "Jag designade och implementerade en mobilbaserad orderhanteringsapplikation som minskade bearbetningstiden för leveranser med 40%, vilket ökade kundnöjdheten och effektiviteten i leveransprocessen."
+        },
+        {
+            "titel": "GreenTech Integration - Hållbarhetsinitiativ",
+            "kund": "Nina Andersson",
+            "foretag": "CleanEco Beverage Co",
+            "beskrivning": "Jag ledde införandet av grön teknologi i produktionsprocessen, vilket resulterade i en 25% minskning av företagets koldioxidutsläpp och stärkte deras ställning som en ledande aktör inom hållbar dryckesproduktion."
+        }
+    ]
+}

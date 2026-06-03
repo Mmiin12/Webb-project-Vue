@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <link href="./../css/general.css" rel="stylesheet">
+        <link href="./../css/anstallda.css" rel="stylesheet">
+        <script src="./../js/main.js" defer></script>
+        <title>Document</title>
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+        
+        <div id="content">
+            <main>
+                <div class="container">
+
+                    <div class="anstalld1">
+                        <div id="bild">
+                            <img src="./../image/images.wsj.jpg" alt="it-arkitekt">
+                        <!-- lägg till en bild -->
+                        </div>
+                        <h3>Erik Johansson: IT-Arkitekt</h3>
+                        <div id="text">
+                            <p>Jag är IT-arkitekten som driver teknologin bakom PowerCharge Enterprises, en föregångare inom energidrycksbranschen.</p>
+                        </div>
+                        <a href="Kristijan.html" class="knapp">Visa mer</a>                    
+                    </div>
+
+                    <div class="anstalld2">
+                        <div id="bild">
+                            <img src="https://cdn.britannica.com/86/182086-050-5FB81069/singer-Taylor-swift-2013.jpg" alt="taylor swift">
+                        </div>
+                        <h3>Huma: </h3>
+                        <div id="text">
+                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit, quaerat. Dolore qui ex expedita eum harum molestias dolores, fugit accusamus consequuntur minus temporibus aliquam deleniti accusantium quidem repellendus minima quia?</p>
+                        </div>
+                        <a href="Huma.html" class="knapp">Visa mer</a>                    
+
+                    </div>
+
+                    <div class="anstalld3">
+                        <div id="bild">
+                            <img src="./../image/professinal.gpg.jpeg" alt=profile">
+                        </div>
+                        <h3>Roy Melly: Marknadsansvarig </h3>
+                        <div id="text">
+                            <p>Mitt namn är Roy Melly och jag ansvarar för att skapa marknadsplaner som ligger i linje med företagets övergripande mål. 
+                                Detta inkluderar att definiera målgrupper, sätta upp mål och välja lämpliga marknadsföringskanaler.</p>
+                        </div>
+                        <a href="Mona.html" class="knapp">Visa mer</a>                    
+                    </div>
+
+                    <div class="anstalld4">
+                        <div id="bild">
+                            <img src="./../image/vanessa.bmp" alt="">
+                        </div>
+                        <h3>Vanessa: </h3>
+                        <div id="text">
+                            <p>Lorem ipsum olor sit, amet consectetur adipisicing elit. Fugit, quaerat. Dolore qui ex expedita eum harum molestias dolores, fugit accusamus consequuntur minus temporibus aliquam deleniti accusantium quidem repellendus minima quia?</p>
+                        </div>
+                        <a href="Vanessa.html" class="knapp">Visa mer</a>                    
+                    </div>
+
+                </div>
+            </main>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

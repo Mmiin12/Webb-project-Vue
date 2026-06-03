@@ -1,0 +1,321 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    }
+    .container{
+    max-width: 1152px;
+    padding: 0 15px;
+    margin: 0 auto;
+    }
+    .hero{
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    }
+    .hero .left img{
+    width: 400px;
+    }
+    .hero .right {
+    color: black;
+    margin-top: -7rem;
+    }
+    .hero .right h6{
+    font-size: 1.6rem;
+   color: black;
+    margin-bottom: 0.5rem;
+    }
+    .hero .right h2{
+    font-size: 4rem;
+    font-weight: 100;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+    }
+    .hero .right h2 span{
+    color: black;
+    margin-left: 25px;
+   
+    }
+
+   
+    .hero .right p{
+    line-height: 1.9;
+    margin-bottom: 2rem;
+    color: black;
+    margin-left: 25px;
+    
+    }
+
+    .flex{
+        display: flex;
+     }
+ 
+    .items-centre{
+        align-items: center;
+    }
+
+    .justify-between{
+        justify-content: space-between;
+    }
+    .justify-center{
+        justify-content: center;
+    }
+    .justify-right{
+        justify-content: right;
+    }
+
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    h1, h6 {
+        text-align: center;
+
+    }
+
+    p {
+        margin-left: 10px;
+    }
+
+    h4{
+        color: black;
+        font-size: 33px;
+    }
+
+   
+
+
+    .wrapper{
+        width: 40%;
+        min-width: 570px;
+        transform: translate(-50%,-50%);
+        left: 50%;
+        top: 50%;
+    }
+    .container{
+        width: 100%;
+        padding: 30px 30px 50px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+    } 
+    .container *{
+        font-family: “Poppins”,sans-serif;
+        color: black;
+        font-weight: 500;
+    }
+
+    h2{
+        margin-bottom: 50px;
+        letter-spacing: 2px;
+        text-align: center;
+        font-size: 33px;
+        font-weight: bold;
+    }
+
+    .h6{
+        color: black;
+
+    }
+
+   
+
+
+    .content .skillbar
+{
+    display: flex;
+    justify-content: center;
+}
+.skillbar
+{ 
+    border: 0.25em solid black;
+    border-radius: 5%;
+    margin: 1em 30%;
+}
+
+.skillbar ul li
+{
+    list-style: none;
+}
+
+.skillbar .bar
+{
+    
+    border: 0.25em solid black;
+    width: 80%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: inherit;
+    
+}
+
+
+.skillbar .fylldHTML 
+{
+    background-color: purple;
+    width: 70%;
+    height: 1em;
+    animation: animH 2s forwards;
+}
+
+
+
+.skillbar .fylldSQL 
+{
+    background-color: purple;
+    width: 60%;
+    height: 1em;
+    animation: animSQL 2s forwards;
+}
+
+
+.skillbar .fylldCSS 
+{
+    background-color: purple;
+    width: 60%;
+    height: 1em;
+    animation: animCSS 2s forwards;
+}
+
+.skillbar .fylldJavaScript 
+{
+    background-color: purple;
+    width: 60%;
+    height: 1em;
+    animation: animJS 2s forwards;
+}
+
+    
+
+
+
+
+@keyframes animH 
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 95%;
+    }
+}
+
+@keyframes animCSS 
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 80%;
+    }
+}
+
+@keyframes animSQL
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 80%;
+    }
+}
+
+@keyframes animJS
+{
+    0% 
+    {
+        width: 0%;
+    }
+
+    100% 
+    {
+        width: 95%;
+    }
+}
+
+
+
+
+
+
+
+#project-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+.cards
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.cards h2
+{
+    color: black;
+}
+
+.cards .projekt1
+{
+    border: 0.25em solid black;
+    width: 30%;
+    text-align: center;
+    margin: 1em;
+    border-radius: 5%;
+}
+
+.cards .projekt2
+{
+    border: 0.25em solid black;
+    width: 30%;
+    text-align: center;
+    margin: 1em;
+    border-radius: 5%;
+}
+.cards .projekt3
+{
+    border: 0.25em solid black;
+    width: 30%;
+    text-align: center;
+    margin: 1em;
+    border-radius: 5%;
+}
+.cards .projekt4
+{
+    border: 0.25em solid black;
+    width: 30%;
+    text-align: center;
+    margin: 1em;
+    border-radius: 5%;
+}
+.cards .projekt5
+{
+    border: 0.25em solid black;
+    width: 30%;
+    text-align: center;
+    margin: 1em;
+    border-radius: 5%;
+}
+
+
+
+@media only screen and (max-width: 992px) { 
+    .progress-container {
+        width: 100%;
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "projekt": [
+        {
+            "title": "Projekt:EcoHarvest Initiative",
+            "customer": "Persson AB",
+            "description":"EcoHarvest Initiative är ett projekt fokuserat på hållbart jordbruk och livsmedelsproduktion. Det syftar till att implementera miljövänliga jordbruksmetoder, främja ekologiskt jordbruk och skapa ett nätverk av lokala bönder som är engagerade i ansvarsfull och etisk livsmedelsproduktion"
+        },
+        {
+            "title": "Projekt: TechHaven CDD",
+            "customer": "TechHaven AB",
+            "description": "TechHaven Accelerator är ett program utformat för att vårda och stödja tekniska startups. Det ger mentorskap, resurser och finansieringsmöjligheter till innovativa tekniska entreprenörer med målet att påskynda utvecklingen och tillväxten av banbrytande tekniska lösningar."
+        },
+        {
+            "title": "Projekt: HealthyCity 2030",
+            "customer": "HealthTech Solutions Inc.",
+            "description": "HealthyCity 2030 är ett omfattande stadsprojekt för hälsa och välmående. Det involverar stadsplanering, samhällsengagemang och folkhälsoinitiativ som syftar till att skapa hälsosammare, mer beboeliga städer till år 2030."
+        },
+        {
+            "title": "Projekt: AI for Good Challenge",
+            "customer": "AI Comapny AB",
+            "description": "Detta projekt är en tävling som uppmuntrar utvecklare och datavetare att använda artificiell intelligens för socialt påverkande projekt. Deltagarna kommer att skapa AI-lösningar som tar itu med pressande globala utmaningar, såsom klimatförändringar, tillgänglighet till sjukvård eller katastrofhantering."
+        },
+        {
+            "title": "Projekt: Future Leaders",
+            "customer": "Milhart AB",
+            "description": "Future Leaders  är ett internationellt ungdomsledarskapsinitiativ. Det syftar till att främja tvärkulturell förståelse och ledarskapsförmåga bland unga vuxna genom utbytesprogram, kulturell fördjupning och samhällsserviceprojekt, för att förbereda dem för att bli framtida globala ledare."
+        }
+    ]
+}

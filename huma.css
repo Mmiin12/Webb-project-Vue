@@ -1,0 +1,270 @@
+:root{
+    --first-color:#eca72c;
+    --second-color:#ee5622;
+    --third-color:#44355b;
+
+    --hover-colors:#944528; 
+
+    --body-bg-color: white;
+    --card-bg-color:lightblue;
+    --modal-bg-color:lightblue;
+    --bg-transparant-color:(0, 0, 0, 0.1);
+    --transparant-color-02:(0, 0, 0, 0.1);
+    --transparant-color-02:(106, 89, 209, 0.1);
+    --line-color:#d7d7d7;
+
+    /*color filter*/
+    --color-filter:invert(1);
+    /*box shadow*/
+    --box-shadow: 0px 0px 20px rgb(0 0 0 / 10%);
+    --small-font-size: 0.9em;
+    --noral-font-size:1em;
+    --scroll-bar-color:#c88c25;
+    --scroll-thumb-color:#a0711f;
+    --scroll-thumb-hover-color:#ee5622;
+}
+
+.home-container{
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.btn{
+    background:var(--second-color) ;
+    color: #fff;
+    font-size: var(--noral-font-size);
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 25px;
+    padding: 20px 30px;
+    letter-spacing: 1px;
+    border-radius: 10px;
+}
+.btn.hover{
+    background:var(--hover-colors);
+}
+
+h2{
+    font-size: 40px;
+    color: #fff;
+    font-size: 4em;
+    font-weight: 600;
+    line-height: 70px;
+}
+
+
+.skills .container .content{
+    width:100%
+}
+
+.skills.container.content{
+    max-width: 700px;
+    margin-bottom: 50px;
+}
+
+.skills-description h3{
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+skills-info{
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 0 auto;
+}
+
+.skills-info h4{
+    margin-bottom: 20px;
+}
+
+.skills-info h4 label{
+    background: var(--second-color);
+    color: #fff;
+    font-size: var(--normal-font-size);
+    font-weight: 400;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+img{
+    width: 30%;
+    height: 250px;
+    align-items: center;
+    margin: auto;
+    float: right;
+}
+.education-all{
+    margin-bottom: 80px;
+}
+
+.edu-list .item{
+    background: var(--card-bg-color);
+    box-shadow: var(--box-shadow);
+    border-bottom: 3px solid var(--second-color);
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    transition: .3s ease;
+}
+
+.edu-list .item .year{
+    font-size: var(--small-font-size);
+    margin-bottom: 5px;
+}
+
+.edu-list .item p{
+    color: var(--third-color);
+    font-size: small;
+}
+.edu-list .item p span{
+    color: var(--first-color);
+    font-size: var(--noral-font-size);
+    font-weight: 500;
+}
+
+.bar{
+    background: var(--card-bg-color);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 6px;
+    transition: .3s ease;
+}
+.bar .info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    font-size: var(--small-font-size);
+}
+
+.bar .info span{
+    font-weight: 500;
+}
+
+.bar .line{
+    position: relative;
+    width: 100%;
+    height: 7px;
+    background: #fff;
+    border-radius: 2px;
+}
+.bar .line:before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: var(--second-color);
+    border-radius: 2px;
+    width: 95%;
+}
+
+.bar .html:before{
+    animation:html 3s forwards ease;
+}
+
+.bar .css:before{
+    animation:css 3s forwards ease;
+}
+
+.bar .java:before{
+    animation:java 3s forwards ease;
+}
+
+.bar .JavaScript:before{
+    animation:JavaScript 3s forwards ease;
+}
+
+.bar .MySQL:before{
+    animation:MySQL 3s forwards ease;
+}
+
+.edu-list .item:hover, .bar:hover{
+    transform: scale(1.03);
+}
+ul{
+    list-style-type: none;
+    padding-right: 10px;
+}
+
+
+@keyframes  html{
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 90%;
+    }
+}
+@keyframes css{
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 80%;
+    }
+}
+@keyframes java{
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 50%;
+    }
+}
+@keyframes JavaScript{
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 90%;
+    }
+}
+@keyframes MySQL{
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 60%;
+    }
+}
+
+#projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    color: black;
+    padding: 10px;
+}
+
+.project-item {
+    padding: 20px;
+    width: 90%;
+    border: 5px solid rgba(0,0,0,0.2);
+    background-color: lightblue;
+    border-radius: 10px;
+    color: black;
+}
+.project-item h3{
+color: black;
+}
+
+.project-item h6{
+    color: black;
+}
+
+.project-item p{
+    color: orangered;
+}
+
+#project-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}

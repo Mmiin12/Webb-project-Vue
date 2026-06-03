@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kontakta oss</title>
+        <link href="./../css/general.css" rel="stylesheet">
+        <link href="./../css/kontaktaOss.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <script src="./../js/main.js" defer></script>
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+        <div class="container">
+            <h1>Kontakta Oss</h1>
+            <p>Här hittar du olika kontaktuppgifter till BLAST.
+                Kontaktcenter finns tillgängligt och de kan svara på en mängd frågor.
+            <br> Här finns även uppgifter till vissa verksamheter och e-tjänster som du kan använda för att tipsa om nya smaker.</p>
+
+                <div class="Kontakt-Box">
+                    
+                    <div class="Kontakt-vänster">
+                        <h3>Skicka ett medelande</h3>
+                        <form id="contaktForm">
+
+                            <div class="input-row">
+
+                            <div class="input-group">
+                                <label>För och Efternamn</label>
+                                <input type="text" id="fullName" required placeholder="Johan Källström">
+                                <div id="fullNameError" class="error"></div>
+                            </div>
+
+                            <div class="input-group">
+                                <label>Telefonnummer</label>
+                                <input type="text" id="phoneNumber" required placeholder="0735748391">
+                                <div id="phoneNumberError" class="error"></div>
+                            </div>
+
+                            <div class="input-group">
+                                <label>E-postadress</label>
+                                <input type="email" id="email" required placeholder="Kalstrom@hotmail.com">
+                                <div id="emailError" class="error"></div>
+                            </div>
+                            </div>
+
+                            <label>Skriv in ditt medelande</label>
+                            <textarea id="message" rows="5" placeholder="Ditt Medelande"></textarea>
+                            <div id="messageError" class="error"></div>
+                            <button type="submit">Skicka</button>
+
+                    </form>
+                    </div>
+
+                    <div class="Kontakt-höger">
+
+                        <h3>Kontaktuppgifter</h3>
+
+                        <table>
+                            <tr>
+                                <td>Adress</td>
+                                <td>BLAST,<br> Massachusetts Hall Cambridge, MA <br> 77982</td>
+                            
+                            </tr>
+
+                            <tr>
+                                <td>Telefonnummer</td>
+                                <td>08703765294</td>
+                            
+                            </tr>
+
+                            <tr>
+                                <td>E-postadress</td>
+                                <td>Blast@gmail.net</td>
+                                
+                            </tr>
+
+                        </table>
+
+                    </div>
+
+                </div>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+
+
+
+        <script>
+
+        const fullNameInput = document.getElementById("fullName");
+        const phoneNumberInput = document.getElementById("phoneNumber");
+        const emailInput = document.getElementById("email");
+        const messageInput = document.getElementById("message");
+
+        const fullNameError = document.getElementById("fullNameError");
+        const phoneNumberError = document.getElementById("phoneNumberError");
+        const emailError = document.getElementById("emailError");
+        const messageError = document.getElementById("messageError");
+
+ 
+            fullNameInput.addEventListener("input", validateFullName);
+            phoneNumberInput.addEventListener("input", validatePhoneNumber);
+            emailInput.addEventListener("input", validateEmail);
+            messageInput.addEventListener("input", validateMessage);
+
+  
+        function validateFullName() {
+            const fullName = fullNameInput.value.trim();
+            if (fullName === "") {
+                fullNameError.textContent = "Skriv in hela ditt namn"
+                return false;
+            } else if (!/^[A-Za-z\s]+$/.test(fullName)) {
+            fullNameError.textContent = "Namnet kan endast innehålla bokstäver och mellanslag";
+            return false;
+            }else {
+                fullNameError.textContent = ""
+                return true; 
+            }
+        }
+
+        
+    function validatePhoneNumber() {
+            const phoneNumber = phoneNumberInput.value.trim();
+            if (phoneNumber === "") {
+                phoneNumberError.textContent = "Telefonnummer måste fyllas i"
+                return false;
+            } else if (!/^\d+$/.test(phoneNumber)) {
+                phoneNumberError.textContent = "Telefonnumret kan endast innehålla siffror"
+                return false;
+
+            } else if (phoneNumber.length !== 10) {
+        phoneNumberError.textContent = "Telefonnumret måste vara 10 siffror"
+        return false;
+
+            } 
+            else {
+                phoneNumberError.textContent = ""
+                return true;
+            }
+        }
+
+        function validateEmail() {
+            const email = emailInput.value.trim();
+            if (email === "") {
+                emailError.textContent = "Email is required"
+                return false;
+            } else if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) {
+        emailError.textContent = "Skriv in ett korrekt email"
+        return false;}
+
+             else {
+                emailError.textContent = ""
+                return true;
+            }
+        }
+
+
+        function validateMessage() {
+            const message = messageInput.value.trim();
+            if (message === "") {
+                messageError.textContent = "Message is required"
+                return false;
+            } else {
+                messageError.textContent = ""
+                return true;
+            }
+        }
+
+   
+        const contactForm = document.getElementById("contaktForm");
+            contactForm.addEventListener("submit", function (event) {
+   
+                const isFullName = validateFullName();
+                const isPhoneNumber = validatePhoneNumber();
+                const isEmail = validateEmail();
+                const isMessage = validateMessage();
+
+                if (!isFullName || !isPhoneNumber || !isEmail || !isMessage) {
+                    event.preventDefault(); 
+                }
+            });
+
+        </script>
+    </body>
+</html>
+
+    
+    

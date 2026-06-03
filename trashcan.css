@@ -1,0 +1,130 @@
+
+/*instead of declaring every color multiplu times we will just give them names*/
+:root{
+    --first-color:#eca72c;
+    --second-color:#ee5622;
+    --third-color:#44355b;
+
+    --hover-colors:#944528; 
+
+    --body-bg-color: white;
+    --card-bg-color:lightblue;
+    --modal-bg-color:lightblue;
+    --bg-transparant-color:(0, 0, 0, 0.1);
+    --transparant-color-02:(0, 0, 0, 0.1);
+    --transparant-color-02:(106, 89, 209, 0.1);
+    --line-color:#d7d7d7;
+
+    /*color filter*/
+    --color-filter:invert(1);
+    /*box shadow*/
+    --box-shadow: 0px 0px 20px rgb(0 0 0 / 10%);
+    --small-font-size: 0.9em;
+    --noral-font-size:1em;
+    --scroll-bar-color:#c88c25;
+    --scroll-thumb-color:#a0711f;
+    --scroll-thumb-hover-color:#ee5622;
+}
+
+
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html{
+    scroll-behavior: smoth;
+
+}
+body{
+    margin: 2rem 0 0 0;
+    transition: .6s ease;
+}
+a{
+    text-decoration: none;
+}
+
+/* home section*/
+.home{
+    position: relative;
+    max-width: 1250px;
+    min-height: 100vh;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 4rem 2rem;
+    flex-direction: column;
+}
+
+.home .home-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.home-container .media-icons{
+    display: flex;
+    flex-direction:column;
+    margin-right: 40px;
+}
+.home-container .media-icons a{
+    color: var(--second-color);
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+.home-container .media-icons a:hover{
+    color: var(--hover-colors);
+}
+
+main h2{
+    color: white;
+    text-align: center;
+}
+main{
+    width: 100%;
+    background-color: #d3a049;
+}
+
+.home-container .info h2{
+    font-size: 4em;
+    font-weight: 600;
+    line-height: 70px;
+}
+
+.home-container .info h3{
+    color: var(--third-color);
+    font-feature-settings: 1.3em;
+    font-weight: 600;
+    line-height: 50px;
+}
+.home-container .info p{
+    color: var(--third-color);
+    font-size: var(--noral-font-size);
+    max-width: 350px;
+}
+.btn{
+    background:var(--second-color) ;
+    color: #fff;
+    font-size: var(--noral-font-size);
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 25px;
+    padding: 20px 30px;
+    letter-spacing: 1px;
+    border-radius: 10px;
+}
+.btn.hover{
+    background:var(--hover-colors);
+}
+.home-container .home-img{
+    position: relative;
+}
+
+.flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

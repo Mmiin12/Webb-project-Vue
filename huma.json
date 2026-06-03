@@ -1,0 +1,34 @@
+{
+    "projekt": [
+        {
+            "title": "Projekt: Willys hemsida",
+            "customer": "Willys AB",
+            "cumtomer name": "Sarah Zakeburg", 
+            "description": "Utveckla en hemsida för Willys med funktioner som produktkatalog, varukorg och säker inloggningssystem. Målet är att skapa en användarvänlig plattform för försäljning av elektronikprodukter online."
+        },
+        {
+            "title": "Projekt: Teknikinnovatörer AB hemsida",
+            "customer": "Teknikinnovatörer AB",
+            "cumtomer name": "Erik Johansson", 
+            "description": "Webbplatsen för Teknikinnovatörer AB är en digital utställning av nyskapande tekniklösningar. Med en stilren och modern design speglar webbplatsen företagets engagemang för innovation. "
+        },
+        {
+            "title": "Projekt: Hållbart Boende AB hemsida",
+            "customer": "Hållbart Boende AB",
+            "cumtomer name": "Magnus Karlsson", 
+            "description": "Webbplatsen för Hållbart Boende AB är en samlingsplats för miljövänner. Webbplatsen har en jordnära färgpalett och bilder som förstärker företagets engagemang för en grönare värld."
+        },
+        {
+            "title": "Projekt: Adventure Explorers Resebyrå hemsida",
+            "customer": "Adventure Explorers Resebyrå",
+            "cumtomer name": "Anna Nilsson", 
+            "description": "Webbplatsen för Adventure Explorers Resebyrå är en inbjudan till äventyrslust. Webbplatsen har fantastiska bilder från exotiska resmål och erbjuder omfattande resepaket för äventyrare."
+        },
+        {
+            "title": "Projekt: Hantverksmässiga Delikatessbageriet'",
+            "customer": "Hantverksmässiga Delikatessbageriet",
+            "cumtomer name": "Emma Andersson", 
+            "description": "Webbplatsen för Hantverksmässiga Delikatessbageriet är ett virtuellt paradis för bakverk. Designad med en varm och inbjudande estetik visar den bageriets handgjorda bakverk och hantverksmässiga bröd. Besökare kan bläddra i ett munvattenframkallande galleri av godsaker, göra beställningar för specialtårtor och få en inblick bakom kulisserna genom fängslande videomaterial."
+        }
+    ]
+}

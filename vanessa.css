@@ -1,0 +1,104 @@
+#profile {
+    background-image: url("./../image/vanessa.bmp");
+    background-size: cover;
+
+    width: max(40%, 100px);
+    aspect-ratio: 1;
+
+    margin: 50px auto;
+
+    border-radius: 50%;
+}
+
+#progress-bars {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.progress-container {
+    width: 50%;
+    padding: 20px 0 20px 0;
+}
+
+.progress-bar {
+    width: 80%;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.progress-value {
+    width: 50%;
+    height: 20px;
+    background-color: white;
+    margin-top: -15px;
+}
+
+.progress-bar h3 {
+    width: 100%;
+    height: 20px;
+
+    text-align: center;
+
+    font-size: 1.2em;
+
+    mix-blend-mode: difference;
+    margin-top: -5px;
+}
+
+#projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+
+    padding: 10px;
+}
+
+.project-item {
+    padding: 20px;
+    width: 90%;
+    border: 5px solid rgba(0,0,0,0.2)
+}
+
+#project-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#title-animation {
+    mix-blend-mode: difference;
+    background-color: black;
+
+    position: absolute;
+
+    width: 0;
+    height: 72px;
+}
+
+#project-title:hover #title-animation{
+    animation: titleAni 3s forwards;
+}
+
+@keyframes titleAni {
+    from {
+        width: 0;
+        background-color: white;
+    }
+
+    to {
+        width: 300px;
+        background-color: black;
+    }
+}
+
+@media only screen and (max-width: 992px) { 
+    .progress-container {
+        width: 100%;
+    }
+}

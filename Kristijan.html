@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+        <link href="./../css/general.css" rel="stylesheet">
+        <link href="./../css/kristijan.css" rel="stylesheet">
+        <script src="./../js/main.js" defer></script>
+        <script src="./../js/kristijan.js" type="module" defer></script>
+
+        <title>Document</title>
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+        <div id="content">
+            <main>
+                <img src="./../image/images.wsj.jpg" alt="it-arkitekt">
+                <h3 id="namn">Erik Johansson</h3>
+                <h3>Vem är jag</h3>
+                <div>
+                    <p>Hej jag heter Erik Johansson och är IT-arkitekten som driver teknologin bakom Blast, en föregångare inom energidrycksbranschen. 
+                        Med min imponerande karriär i både IT och drycker, är jag känd för sin förmåga att förena teknologi med produktinnovation. 
+                        Mina strategier ger företaget en betydande konkurrensfördel, och leder teamet mot nya höjder av prestanda och effektivitet. 
+
+                        <br>
+
+                        Jag tror på kreativ problemlösning och främjar en öppen och samarbetsvillig arbetskultur. Jag ser till att varje led i leveranskedjan är optimerad och säkerställer att systemen är skalbara och robusta för att möta den ständigt växande efterfrågan.
+                        Dessutom är jag en ivrig förespråkare för hållbarhet och har drivit flera initiativ för att minska företagets miljöpåverkan. Genom att integrera grön teknologi och processer har jag hjälpt Blast att bli en föregångare inom hållbarhetsområdet inom dryckesindustrin.
+                        
+                    </p>
+                    <hr>
+                </div>
+                <h3>Skills</h3>
+                <div class="skillbar">
+                    <ul>
+                        <li class="html">HTML (90%)</li>
+                        <div class="bar">
+                            <div class="ifylldHTML"> </div>
+                        </div>
+                        
+                        <li class="css">CSS (95%)</li>
+                        <div class="bar">
+                            <div class="ifylldCSS"></div>
+                        </div>
+
+                        <li class="javas">JAVASCRIPT (80%)</li>
+                        <div class="bar">
+                            <div class="ifylldJAVAS"></div>
+                        </div>
+
+                        <li class="java">JAVA (90%)</li>
+                        <div class="bar">
+                            <div class="ifylldJAVA"></div>
+                        </div>
+
+                        <li class="sql">SQL (50%)</li>
+                        <div class="bar">
+                            <div class="ifylldSQL"></div>
+                        </div>
+                    </ul>
+                </div>
+                <hr>
+                <h3>Projekt</h3>
+                <div class="cards">
+                    
+                    
+                </div>
+            </main>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

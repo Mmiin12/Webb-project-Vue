@@ -1,0 +1,272 @@
+h3{
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    color: white;
+    font-size: 2rem;
+}
+
+main p{
+    padding: 1em;
+    font-size: 1em;
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    color: white;
+}
+
+main{
+    width: 75%;
+    margin: auto;
+    padding: 0 20px;
+    background-color: #2B262B;
+}
+
+.anstalld1
+{
+    background-color: #221E22;
+    margin: 2em;
+    height: 30em;
+    width: 40%;
+    border: inset 0.25em solid black;
+    border-radius: 5%;
+    transition: transform 500ms;
+}
+.anstalld1:hover{
+    box-shadow: 5px 5px 40px #3a3838;    
+    transform: translateY(-0.5em);
+}
+
+.anstalld2{
+    background-color: #221E22;
+    margin: 2em;
+    height: 30em;
+    width: 40%;
+    border: inset 0.25em solid black;
+    border-radius: 5%;
+    transition: transform 500ms;
+}
+.anstalld2:hover{
+    box-shadow: 5px 5px 40px #3a3838;
+    transform: translateY(-0.5em);
+}
+
+.anstalld3{
+    background-color: #221E22;
+    margin: 2em;
+    height: 30em;
+    width: 40%;
+    border: inset 0.25em solid black;
+    border-radius: 5%;
+    transition: transform 500ms;
+}
+.anstalld3:hover{
+    box-shadow: 5px 5px 40px #3a3838;
+    transform: translateY(-0.5em);
+}
+
+.anstalld4{
+    background-color: #221E22;
+    margin: 2em;
+    height: 30em;
+    width: 40%;
+    border: inset 0.25em solid black;
+    border-radius: 5%;
+    transition: transform 500ms;
+}
+.anstalld4:hover{
+    box-shadow: 5px 5px 40px #3a3838;
+    transform: translateY(-0.5em);
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;  
+    animation: cards 1000ms;
+    justify-content: center;
+    padding: auto;
+}
+
+/* .knapp{
+    background-color: #6b5304;
+    width: 20%;
+    height: 2em; 
+    border-radius: 20%;
+    border: 0.25em solid black;
+    margin: 40%; 
+    padding: 0.5em 0.5em;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+} */
+.knapp {
+    display: flex;
+    justify-content: center;
+    margin: 1em 35%;
+    font-size: 1em;
+    padding: 2%;
+    border-radius: 1em;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    text-decoration: none;
+    background-color: #ECA72C;
+    color: white;
+}
+.knapp:hover{
+    border: 0.15em solid white;
+}
+
+/* .anstalld1 .knapp{
+        display: flex;
+        justify-content: center;
+        padding: 2%;
+        margin: 1em 35%;
+} */
+
+img{
+    width:10em;
+    height: 10em;
+    position: relative;
+    border-radius: 50%;
+    background-position: center center;
+    background-size: 135%;
+    background-repeat: no-repeat;
+}
+#bild{
+    display: flex;
+    justify-content: center;
+    margin: 1em 0;
+}
+
+
+
+
+@keyframes cards{
+
+    0%{
+        transform: translateY(5em);
+        opacity: 0%;
+    }
+
+    25%{
+        transform: translateY(4em);
+        opacity: 25%;
+    }
+
+    50%{
+        transform: translateY(2em);
+        opacity: 50%;
+    }
+
+    75%{
+        transform: translateY(1em);
+        opacity: 75%;
+    }
+
+    100%{
+        transform: translateY(0);
+        opacity: 100%;
+    }
+
+}
+
+/* ändra width till % */
+@media only screen and (max-width: 768px)
+{
+    /* .anstalld1
+    {
+    background-color: #221E22;
+    margin: 2em ;
+    height: 25em;
+    width: 20em;
+    border: 0.25em solid black;
+    border-radius: 5%;
+    transition: transform 500ms;
+    } */
+    .anstalld1
+    {
+        background-color: #221E22;
+        margin: 2em;
+        height: 25em;
+        width: 100%;
+        border: inset 0.25em solid black;
+        border-radius: 5%;
+        transition: transform 500ms;
+    }
+
+    .anstalld2
+    {
+        background-color: #221E22;
+        margin: 2em;
+        height: 25em;
+        width: 100%;
+        border: inset 0.25em solid black;
+        border-radius: 5%;
+        transition: transform 500ms;
+    }
+
+    .anstalld3
+    {
+        background-color: #221E22;
+        margin: 2em;
+        height: 25em;
+        width: 100%;
+        border: inset 0.25em solid black;
+        border-radius: 5%;
+        transition: transform 500ms;
+    }
+
+    .anstalld4
+    {
+        background-color: #221E22;
+        margin: 2em;
+        height: 25em;
+        width: 100%;
+        border: inset 0.25em solid black;
+        border-radius: 5%;
+        transition: transform 500ms;
+    }
+
+
+    img
+    {
+        width:6em;
+        height: 6em;
+        position: relative;
+        border-radius: 50%;
+        background-position: center center;
+        background-size: 135%;
+        background-repeat: no-repeat;
+    }
+
+    h3{
+        text-align: center;
+        font-family: 'Oswald', sans-serif;
+        color: white;
+        font-size: 1rem;
+    }
+    
+    main p {
+        padding: inherit;
+        margin: 1em;
+        font-size: 0.8em;
+        text-align: center;
+        font-family: 'Oswald', sans-serif;
+        color: white;
+    }
+
+    .knapp {
+        display: flex;
+        justify-content: center;
+        margin: 1em 30%;
+        font-size: 1em;
+        padding: 2%;
+        border-radius: 1em;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        text-decoration: none;
+        background-color: #ECA72C;
+        color: white;
+    }
+
+}

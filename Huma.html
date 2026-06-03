@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+        <script src="https://kit.fontawesome.com/2e15c4ad37.js" crossorigin="anonymous"></script>
+        <link href="./../css/general.css" rel="stylesheet">
+        <link rel="stylesheet" href="./../css/huma.css">
+        <script src="./../js/main.js" defer></script>
+        <script src="./../js/huma.js" type="module" defer></script>
+        <title>Document</title>
+    </head>
+    <body>
+        <nav>
+            <div id="nav-box">
+                <h1>BLAST</h1>
+                <i id="hamburger-icon" class="fa-solid fa-bars" v-on:click="toggle"></i>
+            </div>
+
+            <ul id="nav-options" v-bind:style="{'margin-top': navHeight + 'px'}">
+                <a href="index.html" class="option">
+                    <li>
+                        Om oss
+                    </li>
+                </a>
+                <a href="anstallda.html" class="option">
+                    <li>
+                        Anställda
+                    </li>
+                </a>
+                <a href="kontaktaOss.html" class="option">
+                    <li>
+                        Kontakta oss
+                    </li>
+                </a>
+                <a href="produkter.html" class="option">
+                    <li>
+                        Produkter
+                    </li>
+                </a>
+            </ul>
+        </nav>
+        <div id="content">
+            <main>
+                    <section class="home" id="profile">
+                        <div class="home-container">
+                            <div class="info">
+                                <div class="home-img">
+                                    <img src="https://cdn.britannica.com/86/182086-050-5FB81069/singer-Taylor-swift-2013.jpg" alt="a picture of taylor swift">
+                                </div>
+                                <h2>Taylor Swift</h2>
+                                <br>
+                                <br>
+                                <br>
+                                <br>
+                                <br>
+                                <h3>SEO aka search enginee operater</h3><!--jag vet inte vad det heter på svenska eller hur det stavas-->
+                                <p>Jag tar med en mängd SEO-erfarenhet till bordet, efter att ha tillbringat flera år med att finslipa mina kunskaper i det ständigt föränderliga digitala landskapet. Under min tid som SEO-specialist har jag haft förmånen att arbeta med olika kunder inom olika branscher, hjälpa dem att uppnå högre sökmotorranking och driva organisk trafik till sina webbplatser. Min expertis omfattar både SEO-strategier på och utanför sidan. Jag utmärker mig i att utföra omfattande sökordsforskning, identifiera lukrativa möjligheter och optimera webbplatsinnehåll för att förbättra söksynlighet. Jag har framgångsrikt skapat och genomfört SEO-kampanjer som resulterat i avsevärda ökningar av organisk söktrafik, och levererat mätbar avkastning på investeringen till kunderna.</p>
+                                <a href="kontaktaOss.html" class="btn">Kontakta mig<i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                    </section>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+                    <section class="skills section" id="skills">
+                        <div class="container flex-center">
+                            <h1 class="section-title-01">Skills</h1>
+                            <h2 class="section-title-02">Skills</h2>
+                            <div class="content">
+                            <div class="skill-description">
+                                <h3>Studier & Skills</h3>
+                                <p>Skicklig i att optimera webbplatser för sökmotorer (SEO) för att förbättra synlighet online och driva organisk trafik. Skicklig i sökordsforskning, optimering på sidan och innehållsstrategi, vilket resulterar i förbättrade sökrankningar och användarengagemang.</p>
+                            </div>
+                            <div class="skills-info education-all">
+                                <div class="education">
+                                    <h4><label>Studier</label></h4>
+                                    <ul class="edu-list">
+                                        <li class="item">
+                                            <span class="year">2022-2025</span>
+                                            <p><span>Bachelers in Information technology</span> - Örebro Universaty, Sweden</p>
+                                        </li>
+                                        <li class="item">
+                                            <span class="year">2025-2026</span>
+                                            <p><span>SEO course</span> - Stockholm Universaty, Sweden</p>
+                                        </li>
+                                        <li class="item">
+                                            <span class="year">2025-2028</span>
+                                            <p><span>Bachelers in Mathematics</span> - Örebro Universaty, Sweden</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="education">
+                                    <h4><label>Skills</label></h4>
+                                    <ul class="bars">
+                                        <li class="bar">
+                                            <div class="info">
+                                                <span >HTML</span>
+                                                <span class="html">90%</span>
+                                            </div>
+                                            <div class="line html"></div>
+                                        </li>
+                                        <li class="bar">
+                                            <div class="info">
+                                                <span>CSS</span>
+                                                <span class="css">80%</span>
+                                            </div>
+                                            <div class="line css"></div>
+                                        </li>
+                                        <li class="bar">
+                                            <div class="info">
+                                                <span>Java</span>
+                                                <span class="Java">50%</span>
+                                            </div>
+                                            <div class="line java"></div>
+                                        </li>
+                                        <li class="bar">
+                                            <div class="info">
+                                                <span>JavaScript</span>
+                                                <span class="JavaScript">90%</span>
+                                            </div>
+                                            <div class="line JavaScript"></div>
+                                        </li>
+                                        <li class="bar">
+                                            <div class="info">
+                                                <span>MySQL</span>
+                                                <span class="MySQL">60%</span>
+                                            </div>
+                                            <div class="line MySQL"></div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4><label>Projects</label></h4>
+                                <div id="projects"></div>
+                                
+                            </div>
+                        </div>
+                        </div>
+                    </section>
+                    
+            </main>
+        </div>
+        <footer>
+            <h2>Gjort av</h2>
+            <div id="footer-flex">
+                <div>
+                    <h3>Kristijan</h3>
+                </div>
+                <div>
+                    <h3>Vanessa</h3>
+                </div>
+                <div>
+                    <h3>Mona</h3>
+                </div>
+                <div>
+                    <h3>Huma</h3>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

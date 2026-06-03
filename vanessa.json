@@ -1,0 +1,29 @@
+{
+    "projekt": [
+        {
+            "title": "Projekt: E-handelswebbplats för XYZ Electronics",
+            "customer": "Johnas Petersson",
+            "description": "Utveckla en e-handelswebbplats för XYZ Electronics med funktioner som produktkatalog, varukorg och säker inloggningssystem. Målet är att skapa en användarvänlig plattform för försäljning av elektronikprodukter online."
+        },
+        {
+            "title": "Projekt: AI-baserad föreslagen produktrekommendation",
+            "customer": "Fredrik Karlsson",
+            "description": "Implementera en AI-algoritm som analyserar användarens tidigare köpbeteende och föreslår klädprodukter baserat på deras preferenser. Syftet är att öka försäljningen och kundlojaliteten genom personligare rekommendationer."
+        },
+        {
+            "title": "Projekt: Mobilapp för hälsoövervakning",
+            "customer": "Jennifer Halmberg",
+            "description": "Skapa en mobilapp som samlar in och analyserar hälsodata från olika enheter som smarta klockor och vågar. Appen ska ge användarna insikter om deras hälsotillstånd och möjliggöra enkel övervakning av fysisk aktivitet och kost."
+        },
+        {
+            "title": "Projekt: Optimering av logistikhanteringssystem",
+            "customer": "Lily Town",
+            "description": "Förbättra det befintliga logistikhanteringssystemet genom att implementera avancerade algoritmer för ruttplanering och resursallokering. Målet är att minska kostnader och förbättra leveransernas effektivitet."
+        },
+        {
+            "title": "Projekt: Spelutveckling - 'Galactic Explorers'",
+            "customer": "Alex Heinsenburg",
+            "description": "Utveckla ett rymdutforsknings- och äventyrsspel med realistisk grafik och interaktiv spelupplevelse. Spelet kommer att erbjuda spelarna möjlighet att utforska olika planeter, handla med rymdresurser och strida mot utomjordiska varelser i en öppen rymdmiljö."
+        }
+    ]
+}
